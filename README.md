@@ -4,6 +4,8 @@ A full-featured college tech club management platform with events, challenges, p
 
 LIVE DEMO 
 https://lalitha-70436.github.io/cortex-chaos/
+THERE R 2 DEMOS JUST EXPLORE 
+EXPLORE THE ADMIN DEMO AS WELL
 
 ## 📁 Project Structure
 
