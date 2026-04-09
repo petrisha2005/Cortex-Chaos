@@ -1,0 +1,44 @@
+[
+  {
+    "emoji": "🌱",
+    "name": "Seedling",
+    "desc": "New core member",
+    "pts": 0,
+    "minPts": 0
+  },
+  {
+    "emoji": "⚡",
+    "name": "Active",
+    "desc": "Contributed to 3+ events",
+    "pts": 200,
+    "minPts": 200
+  },
+  {
+    "emoji": "🔥",
+    "name": "Spark",
+    "desc": "Contributed to 6+ events",
+    "pts": 400,
+    "minPts": 400
+  },
+  {
+    "emoji": "🏅",
+    "name": "Achiever",
+    "desc": "500+ contribution points",
+    "pts": 500,
+    "minPts": 500
+  },
+  {
+    "emoji": "💎",
+    "name": "Diamond",
+    "desc": "750+ contribution points",
+    "pts": 750,
+    "minPts": 750
+  },
+  {
+    "emoji": "👑",
+    "name": "Legend",
+    "desc": "1000+ contribution points",
+    "pts": 1000,
+    "minPts": 1000
+  }
+]

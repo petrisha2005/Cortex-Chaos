@@ -1,0 +1,140 @@
+{
+  "users": [
+    {
+      "name": "Alex Johnson",
+      "handle": "alexj",
+      "email": "alex.j@college.edu",
+      "password": "demo1234",
+      "role": "member",
+      "score": 847,
+      "submissions": 12,
+      "events": 5,
+      "rank": 8,
+      "badges": ["🥇", "🔵", "🎟️", "🔥"],
+      "avatar": "⚡",
+      "color": "rgba(230,57,70,0.2)",
+      "points": 340,
+      "banned": false
+    },
+    {
+      "name": "Riya Mehta",
+      "handle": "riyam",
+      "email": "riya.m@college.edu",
+      "password": "admin1234",
+      "role": "admin",
+      "score": 1240,
+      "submissions": 18,
+      "events": 12,
+      "rank": 1,
+      "badges": ["👑", "🔥", "🥇"],
+      "avatar": "🌟",
+      "color": "rgba(168,85,247,0.2)",
+      "points": 1240,
+      "banned": false
+    }
+  ],
+  "team": [
+    { "name": "Riya Mehta",   "role": "Club Lead",  "domain": "Web",    "batch": "2024", "emoji": "🌟", "color": "rgba(168,85,247,0.2)", "skills": ["React","Node","AWS"],              "alumni": false, "tier": "lead",   "points": 1240 },
+    { "name": "Karan Singh",  "role": "Club Lead",  "domain": "AI/ML",  "batch": "2024", "emoji": "🤖", "color": "rgba(0,245,212,0.2)",  "skills": ["Python","TensorFlow","PyTorch"],   "alumni": false, "tier": "lead",   "points": 1105 },
+    { "name": "Ananya Iyer",  "role": "Core Team",  "domain": "Design", "batch": "2025", "emoji": "🎨", "color": "rgba(245,166,35,0.2)", "skills": ["Figma","CSS","Illustrator"],       "alumni": false, "tier": "core",   "points": 780  },
+    { "name": "Rohan Dev",    "role": "Core Team",  "domain": "Web",    "batch": "2025", "emoji": "💻", "color": "rgba(230,57,70,0.2)",  "skills": ["Vue","Laravel","MySQL"],           "alumni": false, "tier": "core",   "points": 650  },
+    { "name": "Priya Kaur",   "role": "Core Team",  "domain": "AI/ML",  "batch": "2025", "emoji": "📊", "color": "rgba(0,245,212,0.2)",  "skills": ["Python","Sklearn","Pandas"],       "alumni": false, "tier": "core",   "points": 590  },
+    { "name": "Arjun Nair",   "role": "Member",     "domain": "Web",    "batch": "2026", "emoji": "🚀", "color": "rgba(230,57,70,0.15)", "skills": ["React","TypeScript"],              "alumni": false, "tier": "member", "points": 320  },
+    { "name": "Sneha Patel",  "role": "Member",     "domain": "Design", "batch": "2026", "emoji": "✏️", "color": "rgba(245,166,35,0.15)","skills": ["Figma","Framer"],                  "alumni": false, "tier": "member", "points": 280  },
+    { "name": "Vikram Rao",   "role": "Member",     "domain": "AI/ML",  "batch": "2026", "emoji": "🧠", "color": "rgba(168,85,247,0.15)","skills": ["Python","OpenCV"],                 "alumni": false, "tier": "member", "points": 210  },
+    { "name": "Divya Shah",   "role": "Member",     "domain": "Web",    "batch": "2026", "emoji": "⚡", "color": "rgba(0,245,212,0.15)", "skills": ["Next.js","Tailwind"],              "alumni": false, "tier": "member", "points": 190  },
+    { "name": "Aman Gupta",   "role": "Alumni",     "domain": "Web",    "batch": "2023", "emoji": "🎓", "color": "rgba(255,255,255,0.05)","skills": ["React","AWS","Go"],               "alumni": true,  "tier": "alumni", "points": 2100 },
+    { "name": "Nisha Verma",  "role": "Alumni",     "domain": "AI/ML",  "batch": "2023", "emoji": "🎓", "color": "rgba(255,255,255,0.05)","skills": ["Python","NLP"],                   "alumni": true,  "tier": "alumni", "points": 1890 }
+  ],
+  "events": [
+    { "id": 1, "title": "Web Dev Workshop",     "category": "Workshop",    "date": "Apr 20, 2026", "time": "10:00 AM", "venue": "Lab 204, Main Block",  "mode": "offline", "banner": "🌐", "color": "linear-gradient(135deg,#1a1a4e,#2d2d8e)", "registrations": 87,  "maxReg": 150, "status": "upcoming", "description": "Hands-on workshop covering modern web development with React, TailwindCSS, and Vercel deployment.", "feedbackEnabled": true  },
+    { "id": 2, "title": "HackFest 2026",        "category": "Hackathon",   "date": "May 3–4, 2026","time": "9:00 AM",  "venue": "Auditorium Hall",      "mode": "offline", "banner": "⚡", "color": "linear-gradient(135deg,#4a0000,#8b0000)",  "registrations": 142, "maxReg": 200, "status": "upcoming", "description": "24-hour hackathon open to all students. Build something incredible.",                                      "feedbackEnabled": false },
+    { "id": 3, "title": "AI/ML Talk Series",    "category": "Talk",        "date": "Apr 25, 2026", "time": "3:00 PM",  "venue": "Online (Meet)",        "mode": "online",  "banner": "🤖", "color": "linear-gradient(135deg,#002020,#004040)",  "registrations": 56,  "maxReg": 500, "status": "upcoming", "description": "Distinguished speaker series on modern AI and machine learning trends.",                                    "feedbackEnabled": false },
+    { "id": 4, "title": "DevJam Spring",        "category": "Competition", "date": "Mar 15, 2026", "time": "10:00 AM", "venue": "Lab Block",            "mode": "offline", "banner": "🏆", "color": "linear-gradient(135deg,#1a0a00,#3d2200)",  "registrations": 210, "maxReg": 210, "status": "past",     "winner": "Team Nexus", "description": "The biggest inter-college web dev competition of the semester.",                             "feedbackEnabled": true  },
+    { "id": 5, "title": "UI/UX Design Bootcamp","category": "Workshop",    "date": "Feb 28, 2026", "time": "11:00 AM", "venue": "Design Studio",        "mode": "offline", "banner": "🎨", "color": "linear-gradient(135deg,#1a003a,#3d007a)",  "registrations": 64,  "maxReg": 80,  "status": "past",     "description": "Full day bootcamp covering Figma, prototyping and design systems.",                                         "feedbackEnabled": true  }
+  ],
+  "challenges": [
+    { "id": 1, "title": "UI/UX Redesign Challenge",       "difficulty": "Easy",   "category": "UI/UX",            "deadline": "Apr 20, 2026", "submissions": 34, "status": "live",     "desc": "Redesign the college portal homepage with a modern, accessible interface. Submit your Figma prototype and live coded version." },
+    { "id": 2, "title": "Full-Stack Social Platform",     "difficulty": "Hard",   "category": "Full-Stack",       "deadline": "Apr 28, 2026", "submissions": 12, "status": "live",     "desc": "Build a minimal social media platform with auth, posts, likes, and real-time notifications. Deploy it and submit GitHub + live URL." },
+    { "id": 3, "title": "RESTful API Design Sprint",      "difficulty": "Medium", "category": "API Design",       "deadline": "Apr 15, 2026", "submissions": 28, "status": "live",     "desc": "Design and implement a well-documented REST API for a library management system with auth, CRUD, and pagination." },
+    { "id": 4, "title": "Open Innovation: Climate Tech",  "difficulty": "Hard",   "category": "Open Innovation",  "deadline": "May 5, 2026",  "submissions": 7,  "status": "upcoming", "desc": "Build any web application that addresses a climate change problem. Judged on impact, innovation, and technical execution." },
+    { "id": 5, "title": "CSS Art Challenge",              "difficulty": "Easy",   "category": "UI/UX",            "deadline": "Apr 10, 2026", "submissions": 41, "status": "closed",   "desc": "Create a stunning piece of art using only HTML and CSS — no images, no SVG, no Canvas. Most creative entry wins." },
+    { "id": 6, "title": "Microservices Architecture",     "difficulty": "Medium", "category": "API Design",       "deadline": "Apr 22, 2026", "submissions": 15, "status": "live",     "desc": "Build a simple e-commerce backend using microservices with Docker. Include auth, product, and order services." }
+  ],
+  "projects": [
+    { "id": 1, "title": "StudyBuddy AI",   "domain": "AI/ML",   "year": "2026", "emoji": "🤖", "color": "linear-gradient(135deg,#001a1a,#003333)", "stack": ["Python","FastAPI","React","OpenAI"],      "team": ["Riya M.","Karan S."],   "featured": true,  "likes": 47, "desc": "AI-powered study companion that generates personalized quizzes and explains concepts using GPT-4." },
+    { "id": 2, "title": "CampusEats",      "domain": "Web",     "year": "2026", "emoji": "🍕", "color": "linear-gradient(135deg,#1a0a00,#3d1500)", "stack": ["Next.js","Prisma","PostgreSQL","Stripe"],  "team": ["Rohan D.","Arjun N."],  "featured": true,  "likes": 38, "desc": "Food ordering platform for college canteens with real-time tracking and UPI payment integration." },
+    { "id": 3, "title": "GreenRoute",      "domain": "Web",     "year": "2025", "emoji": "🌱", "color": "linear-gradient(135deg,#001a00,#002d00)", "stack": ["React","Node","MongoDB","Maps API"],       "team": ["Priya K.","Divya S."],  "featured": false, "likes": 24, "desc": "Sustainable travel planner that calculates carbon footprint and suggests eco-friendly alternatives." },
+    { "id": 4, "title": "FaceSafe",        "domain": "AI/ML",   "year": "2025", "emoji": "🔒", "color": "linear-gradient(135deg,#10001a,#200035)", "stack": ["Python","OpenCV","Flask","React"],         "team": ["Vikram R.","Ananya I."],"featured": false, "likes": 31, "desc": "Privacy-first face anonymization tool for event photos — auto-detects and blurs faces before publishing." },
+    { "id": 5, "title": "CodeCollab",      "domain": "Web",     "year": "2025", "emoji": "💡", "color": "linear-gradient(135deg,#001033,#001a55)", "stack": ["React","Socket.IO","Monaco","Node"],       "team": ["Sneha P.","Arjun N."],  "featured": false, "likes": 56, "desc": "Real-time collaborative code editor with syntax highlighting, chat, and version history." },
+    { "id": 6, "title": "PlantDoc",        "domain": "Mobile",  "year": "2026", "emoji": "🌿", "color": "linear-gradient(135deg,#001500,#002800)", "stack": ["React Native","TensorFlow Lite","Firebase"],"team": ["Vikram R.","Divya S."], "featured": false, "likes": 19, "desc": "Mobile app that diagnoses plant diseases from photos using on-device ML — works offline." }
+  ],
+  "leaderboard": [
+    { "name": "Riya Mehta",       "handle": "riyam",   "score": 1240, "submissions": 18, "badge": "👑", "rank": 1,  "color": "rgba(168,85,247,0.2)",  "emoji": "🌟" },
+    { "name": "Aditya Kumar",     "handle": "aditk",   "score": 1105, "submissions": 15, "badge": "👑", "rank": 2,  "color": "rgba(245,166,35,0.2)",  "emoji": "🏆" },
+    { "name": "Neha Sharma",      "handle": "nehas",   "score": 980,  "submissions": 14, "badge": "🔵", "rank": 3,  "color": "rgba(0,245,212,0.2)",   "emoji": "⚡" },
+    { "name": "Rahul Jain",       "handle": "rahulj",  "score": 904,  "submissions": 11, "badge": "🔵", "rank": 4,  "color": "rgba(230,57,70,0.2)",   "emoji": "🚀" },
+    { "name": "Pooja Nair",       "handle": "poojan",  "score": 862,  "submissions": 12, "badge": "🔵", "rank": 5,  "color": "rgba(34,197,94,0.2)",   "emoji": "💡" },
+    { "name": "Alex Johnson",     "handle": "alexj",   "score": 847,  "submissions": 12, "badge": "🔵", "rank": 6,  "color": "rgba(230,57,70,0.15)",  "emoji": "⚡" },
+    { "name": "Karan Patel",      "handle": "karanp",  "score": 720,  "submissions": 9,  "badge": "🟢", "rank": 7,  "color": "rgba(0,245,212,0.15)",  "emoji": "🤖" },
+    { "name": "Simran Bedi",      "handle": "simranb", "score": 650,  "submissions": 8,  "badge": "🟢", "rank": 8,  "color": "rgba(245,166,35,0.15)", "emoji": "🎨" },
+    { "name": "Dev Choudhary",    "handle": "devc",    "score": 540,  "submissions": 7,  "badge": "🟢", "rank": 9,  "color": "rgba(168,85,247,0.15)", "emoji": "💻" },
+    { "name": "Meera Rao",        "handle": "meerar",  "score": 420,  "submissions": 6,  "badge": "🟢", "rank": 10, "color": "rgba(34,197,94,0.15)",  "emoji": "🌱" }
+  ],
+  "suggestions": [
+    { "id": 1, "title": "Cybersecurity Capture The Flag",     "category": "Competition", "desc": "A CTF event where members solve security challenges. Great for learning ethical hacking.",               "by": "@alexj",   "votes": 24, "status": "considering" },
+    { "id": 2, "title": "Open Source Contribution Sprint",    "category": "Workshop",    "desc": "A weekend dedicated to contributing to popular open source projects with mentor guidance.",               "by": "@karanp",  "votes": 19, "status": "considering" },
+    { "id": 3, "title": "Flutter Mobile Dev Bootcamp",        "category": "Bootcamp",    "desc": "Two-day bootcamp on Flutter for building cross-platform mobile apps from scratch.",                       "by": "@sneha",   "votes": 31, "status": "approved"    },
+    { "id": 4, "title": "Tech Resume Review Workshop",        "category": "Workshop",    "desc": "Industry professionals review club member resumes and LinkedIn profiles.",                               "by": "@rahulj",  "votes": 15, "status": "pending"     },
+    { "id": 5, "title": "AI Tools Hackathon",                 "category": "Hackathon",   "desc": "Build creative projects using latest AI tools — 12-hour hackathon format.",                              "by": "@vikram",  "votes": 8,  "status": "pending"     }
+  ],
+  "certificates": [
+    { "id": 1, "event": "Web Dev Workshop",          "date": "Feb 10, 2026",  "type": "Participation", "icon": "🌐" },
+    { "id": 2, "event": "UI/UX Design Bootcamp",     "date": "Feb 28, 2026",  "type": "Completion",    "icon": "🎨" },
+    { "id": 3, "event": "DevJam Spring — Runner Up", "date": "Mar 15, 2026",  "type": "Achievement",   "icon": "🥈" }
+  ],
+  "badges": [
+    { "emoji": "🥇", "name": "First Submit",     "desc": "Submitted your first challenge",          "pts": 0,    "earned": true  },
+    { "emoji": "🔵", "name": "Expert",           "desc": "Reached 500+ XP",                         "pts": 500,  "earned": true  },
+    { "emoji": "🎟️", "name": "Event Goer",       "desc": "Attended 5+ events",                      "pts": 0,    "earned": true  },
+    { "emoji": "🔥", "name": "Win Streak",        "desc": "Won 3 challenges in a row",               "pts": 0,    "earned": true  },
+    { "emoji": "🏆", "name": "Hackathon Hero",    "desc": "Won or placed in a hackathon",            "pts": 0,    "earned": false },
+    { "emoji": "💡", "name": "Idea Maker",        "desc": "Had a suggestion approved",               "pts": 0,    "earned": false },
+    { "emoji": "🌟", "name": "Core Star",         "desc": "Reached 750+ contribution points",        "pts": 750,  "earned": false },
+    { "emoji": "👑", "name": "Legend",            "desc": "Reached 1000+ XP",                        "pts": 1000, "earned": false }
+  ],
+  "coreBadges": [
+    { "emoji": "🌱", "name": "Seedling", "desc": "New core member",              "pts": 0,   "minPts": 0   },
+    { "emoji": "⚡", "name": "Active",   "desc": "Contributed to 3+ events",     "pts": 200, "minPts": 200 },
+    { "emoji": "🔥", "name": "Spark",    "desc": "Contributed to 6+ events",     "pts": 400, "minPts": 400 },
+    { "emoji": "🏅", "name": "Achiever", "desc": "500+ contribution points",     "pts": 500, "minPts": 500 },
+    { "emoji": "💎", "name": "Diamond",  "desc": "750+ contribution points",     "pts": 750, "minPts": 750 },
+    { "emoji": "👑", "name": "Legend",   "desc": "1000+ contribution points",    "pts": 1000,"minPts": 1000}
+  ],
+  "feedbackSubmissions": [
+    { "event": "DevJam Spring",     "by": "@nehas",  "rating": 5, "comment": "Amazing experience, the judges were very helpful and the vibe was great!",        "date": "Mar 16, 2026", "eventId": 4, "userId": "nehas"  },
+    { "event": "Web Dev Workshop",  "by": "@arjunn", "rating": 4, "comment": "Very informative, would love more hands-on time. Overall great session.",          "date": "Feb 12, 2026", "eventId": 1, "userId": "arjunn" }
+  ],
+  "gallery": {
+    "albums": ["All", "HackFest 2026", "DevJam Spring", "UI/UX Bootcamp", "Club Orientation"],
+    "photos": [
+      { "album": "HackFest 2026",      "src": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=400&q=80", "caption": "Hacking through the night",      "h": 200 },
+      { "album": "HackFest 2026",      "src": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=400&q=80", "caption": "Winner announcement moment",     "h": 260 },
+      { "album": "HackFest 2026",      "src": "https://images.unsplash.com/photo-1543269865-cbf427effbad?w=400&q=80", "caption": "Team collaboration vibes",         "h": 180 },
+      { "album": "HackFest 2026",      "src": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?w=400&q=80", "caption": "3am coffee runs",                  "h": 220 },
+      { "album": "DevJam Spring",      "src": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=400&q=80", "caption": "Opening keynote",               "h": 240 },
+      { "album": "DevJam Spring",      "src": "https://images.unsplash.com/photo-1528605248644-14dd04022da1?w=400&q=80", "caption": "Team presentations",            "h": 190 },
+      { "album": "DevJam Spring",      "src": "https://images.unsplash.com/photo-1475721027785-f74eccf877e2?w=400&q=80", "caption": "Prize ceremony",                "h": 210 },
+      { "album": "UI/UX Bootcamp",     "src": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=400&q=80", "caption": "Figma prototyping session",     "h": 200 },
+      { "album": "UI/UX Bootcamp",     "src": "https://images.unsplash.com/photo-1531538606174-0f90ff5dce83?w=400&q=80", "caption": "Sketching wireframes",          "h": 170 },
+      { "album": "Club Orientation",   "src": "https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=400&q=80", "caption": "Welcome freshers 2026!",        "h": 230 },
+      { "album": "Club Orientation",   "src": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=400&q=80", "caption": "Core team introductions",       "h": 185 },
+      { "album": "Club Orientation",   "src": "https://images.unsplash.com/photo-1515187029135-18ee286d815b?w=400&q=80", "caption": "Group photo time",              "h": 250 }
+    ]
+  },
+  "announcements": [],
+  "submissions": [],
+  "registrations": {},
+  "votes": {},
+  "likes": {}
+}

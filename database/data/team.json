@@ -1,0 +1,173 @@
+[
+  {
+    "name": "Riya Mehta",
+    "role": "Club Lead",
+    "domain": "Web",
+    "batch": "2024",
+    "emoji": "🌟",
+    "color": "rgba(168,85,247,0.2)",
+    "skills": [
+      "React",
+      "Node",
+      "AWS"
+    ],
+    "alumni": false,
+    "tier": "lead",
+    "points": 1240
+  },
+  {
+    "name": "Karan Singh",
+    "role": "Club Lead",
+    "domain": "AI/ML",
+    "batch": "2024",
+    "emoji": "🤖",
+    "color": "rgba(0,245,212,0.2)",
+    "skills": [
+      "Python",
+      "TensorFlow",
+      "PyTorch"
+    ],
+    "alumni": false,
+    "tier": "lead",
+    "points": 1105
+  },
+  {
+    "name": "Ananya Iyer",
+    "role": "Core Team",
+    "domain": "Design",
+    "batch": "2025",
+    "emoji": "🎨",
+    "color": "rgba(245,166,35,0.2)",
+    "skills": [
+      "Figma",
+      "CSS",
+      "Illustrator"
+    ],
+    "alumni": false,
+    "tier": "core",
+    "points": 780
+  },
+  {
+    "name": "Rohan Dev",
+    "role": "Core Team",
+    "domain": "Web",
+    "batch": "2025",
+    "emoji": "💻",
+    "color": "rgba(230,57,70,0.2)",
+    "skills": [
+      "Vue",
+      "Laravel",
+      "MySQL"
+    ],
+    "alumni": false,
+    "tier": "core",
+    "points": 650
+  },
+  {
+    "name": "Priya Kaur",
+    "role": "Core Team",
+    "domain": "AI/ML",
+    "batch": "2025",
+    "emoji": "📊",
+    "color": "rgba(0,245,212,0.2)",
+    "skills": [
+      "Python",
+      "Sklearn",
+      "Pandas"
+    ],
+    "alumni": false,
+    "tier": "core",
+    "points": 590
+  },
+  {
+    "name": "Arjun Nair",
+    "role": "Member",
+    "domain": "Web",
+    "batch": "2026",
+    "emoji": "🚀",
+    "color": "rgba(230,57,70,0.15)",
+    "skills": [
+      "React",
+      "TypeScript"
+    ],
+    "alumni": false,
+    "tier": "member",
+    "points": 320
+  },
+  {
+    "name": "Sneha Patel",
+    "role": "Member",
+    "domain": "Design",
+    "batch": "2026",
+    "emoji": "✏️",
+    "color": "rgba(245,166,35,0.15)",
+    "skills": [
+      "Figma",
+      "Framer"
+    ],
+    "alumni": false,
+    "tier": "member",
+    "points": 280
+  },
+  {
+    "name": "Vikram Rao",
+    "role": "Member",
+    "domain": "AI/ML",
+    "batch": "2026",
+    "emoji": "🧠",
+    "color": "rgba(168,85,247,0.15)",
+    "skills": [
+      "Python",
+      "OpenCV"
+    ],
+    "alumni": false,
+    "tier": "member",
+    "points": 210
+  },
+  {
+    "name": "Divya Shah",
+    "role": "Member",
+    "domain": "Web",
+    "batch": "2026",
+    "emoji": "⚡",
+    "color": "rgba(0,245,212,0.15)",
+    "skills": [
+      "Next.js",
+      "Tailwind"
+    ],
+    "alumni": false,
+    "tier": "member",
+    "points": 190
+  },
+  {
+    "name": "Aman Gupta",
+    "role": "Alumni",
+    "domain": "Web",
+    "batch": "2023",
+    "emoji": "🎓",
+    "color": "rgba(255,255,255,0.05)",
+    "skills": [
+      "React",
+      "AWS",
+      "Go"
+    ],
+    "alumni": true,
+    "tier": "alumni",
+    "points": 2100
+  },
+  {
+    "name": "Nisha Verma",
+    "role": "Alumni",
+    "domain": "AI/ML",
+    "batch": "2023",
+    "emoji": "🎓",
+    "color": "rgba(255,255,255,0.05)",
+    "skills": [
+      "Python",
+      "NLP"
+    ],
+    "alumni": true,
+    "tier": "alumni",
+    "points": 1890
+  }
+]

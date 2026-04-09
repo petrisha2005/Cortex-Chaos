@@ -1,0 +1,43 @@
+[
+  {
+    "name": "Alex Johnson",
+    "handle": "alexj",
+    "email": "alex.j@college.edu",
+    "password": "demo1234",
+    "role": "member",
+    "score": 847,
+    "submissions": 12,
+    "events": 5,
+    "rank": 8,
+    "badges": [
+      "🥇",
+      "🔵",
+      "🎟️",
+      "🔥"
+    ],
+    "avatar": "⚡",
+    "color": "rgba(230,57,70,0.2)",
+    "points": 340,
+    "banned": false
+  },
+  {
+    "name": "Riya Mehta",
+    "handle": "riyam",
+    "email": "riya.m@college.edu",
+    "password": "admin1234",
+    "role": "admin",
+    "score": 1240,
+    "submissions": 18,
+    "events": 12,
+    "rank": 1,
+    "badges": [
+      "👑",
+      "🔥",
+      "🥇"
+    ],
+    "avatar": "🌟",
+    "color": "rgba(168,85,247,0.2)",
+    "points": 1240,
+    "banned": false
+  }
+]

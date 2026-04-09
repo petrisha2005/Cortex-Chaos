@@ -1,0 +1,127 @@
+[
+  {
+    "id": 1,
+    "title": "StudyBuddy AI",
+    "domain": "AI/ML",
+    "year": "2026",
+    "emoji": "🤖",
+    "color": "linear-gradient(135deg,#001a1a,#003333)",
+    "stack": [
+      "Python",
+      "FastAPI",
+      "React",
+      "OpenAI"
+    ],
+    "team": [
+      "Riya M.",
+      "Karan S."
+    ],
+    "featured": true,
+    "likes": 47,
+    "desc": "AI-powered study companion that generates personalized quizzes and explains concepts using GPT-4."
+  },
+  {
+    "id": 2,
+    "title": "CampusEats",
+    "domain": "Web",
+    "year": "2026",
+    "emoji": "🍕",
+    "color": "linear-gradient(135deg,#1a0a00,#3d1500)",
+    "stack": [
+      "Next.js",
+      "Prisma",
+      "PostgreSQL",
+      "Stripe"
+    ],
+    "team": [
+      "Rohan D.",
+      "Arjun N."
+    ],
+    "featured": true,
+    "likes": 38,
+    "desc": "Food ordering platform for college canteens with real-time tracking and UPI payment integration."
+  },
+  {
+    "id": 3,
+    "title": "GreenRoute",
+    "domain": "Web",
+    "year": "2025",
+    "emoji": "🌱",
+    "color": "linear-gradient(135deg,#001a00,#002d00)",
+    "stack": [
+      "React",
+      "Node",
+      "MongoDB",
+      "Maps API"
+    ],
+    "team": [
+      "Priya K.",
+      "Divya S."
+    ],
+    "featured": false,
+    "likes": 24,
+    "desc": "Sustainable travel planner that calculates carbon footprint and suggests eco-friendly alternatives."
+  },
+  {
+    "id": 4,
+    "title": "FaceSafe",
+    "domain": "AI/ML",
+    "year": "2025",
+    "emoji": "🔒",
+    "color": "linear-gradient(135deg,#10001a,#200035)",
+    "stack": [
+      "Python",
+      "OpenCV",
+      "Flask",
+      "React"
+    ],
+    "team": [
+      "Vikram R.",
+      "Ananya I."
+    ],
+    "featured": false,
+    "likes": 31,
+    "desc": "Privacy-first face anonymization tool for event photos — auto-detects and blurs faces before publishing."
+  },
+  {
+    "id": 5,
+    "title": "CodeCollab",
+    "domain": "Web",
+    "year": "2025",
+    "emoji": "💡",
+    "color": "linear-gradient(135deg,#001033,#001a55)",
+    "stack": [
+      "React",
+      "Socket.IO",
+      "Monaco",
+      "Node"
+    ],
+    "team": [
+      "Sneha P.",
+      "Arjun N."
+    ],
+    "featured": false,
+    "likes": 56,
+    "desc": "Real-time collaborative code editor with syntax highlighting, chat, and version history."
+  },
+  {
+    "id": 6,
+    "title": "PlantDoc",
+    "domain": "Mobile",
+    "year": "2026",
+    "emoji": "🌿",
+    "color": "linear-gradient(135deg,#001500,#002800)",
+    "stack": [
+      "React Native",
+      "TensorFlow Lite",
+      "Firebase"
+    ],
+    "team": [
+      "Vikram R.",
+      "Divya S."
+    ],
+    "featured": false,
+    "likes": 19,
+    "desc": "Mobile app that diagnoses plant diseases from photos using on-device ML — works offline."
+  }
+]

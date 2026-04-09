@@ -1,0 +1,83 @@
+{
+  "albums": [
+    "All",
+    "HackFest 2026",
+    "DevJam Spring",
+    "UI/UX Bootcamp",
+    "Club Orientation"
+  ],
+  "photos": [
+    {
+      "album": "HackFest 2026",
+      "src": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=400&q=80",
+      "caption": "Hacking through the night",
+      "h": 200
+    },
+    {
+      "album": "HackFest 2026",
+      "src": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=400&q=80",
+      "caption": "Winner announcement moment",
+      "h": 260
+    },
+    {
+      "album": "HackFest 2026",
+      "src": "https://images.unsplash.com/photo-1543269865-cbf427effbad?w=400&q=80",
+      "caption": "Team collaboration vibes",
+      "h": 180
+    },
+    {
+      "album": "HackFest 2026",
+      "src": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?w=400&q=80",
+      "caption": "3am coffee runs",
+      "h": 220
+    },
+    {
+      "album": "DevJam Spring",
+      "src": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=400&q=80",
+      "caption": "Opening keynote",
+      "h": 240
+    },
+    {
+      "album": "DevJam Spring",
+      "src": "https://images.unsplash.com/photo-1528605248644-14dd04022da1?w=400&q=80",
+      "caption": "Team presentations",
+      "h": 190
+    },
+    {
+      "album": "DevJam Spring",
+      "src": "https://images.unsplash.com/photo-1475721027785-f74eccf877e2?w=400&q=80",
+      "caption": "Prize ceremony",
+      "h": 210
+    },
+    {
+      "album": "UI/UX Bootcamp",
+      "src": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=400&q=80",
+      "caption": "Figma prototyping session",
+      "h": 200
+    },
+    {
+      "album": "UI/UX Bootcamp",
+      "src": "https://images.unsplash.com/photo-1531538606174-0f90ff5dce83?w=400&q=80",
+      "caption": "Sketching wireframes",
+      "h": 170
+    },
+    {
+      "album": "Club Orientation",
+      "src": "https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=400&q=80",
+      "caption": "Welcome freshers 2026!",
+      "h": 230
+    },
+    {
+      "album": "Club Orientation",
+      "src": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=400&q=80",
+      "caption": "Core team introductions",
+      "h": 185
+    },
+    {
+      "album": "Club Orientation",
+      "src": "https://images.unsplash.com/photo-1515187029135-18ee286d815b?w=400&q=80",
+      "caption": "Group photo time",
+      "h": 250
+    }
+  ]
+}

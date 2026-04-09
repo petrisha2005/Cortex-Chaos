@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "title": "Cybersecurity Capture The Flag",
+    "category": "Competition",
+    "desc": "A CTF event where members solve security challenges. Great for learning ethical hacking.",
+    "by": "@alexj",
+    "votes": 24,
+    "status": "considering"
+  },
+  {
+    "id": 2,
+    "title": "Open Source Contribution Sprint",
+    "category": "Workshop",
+    "desc": "A weekend dedicated to contributing to popular open source projects with mentor guidance.",
+    "by": "@karanp",
+    "votes": 19,
+    "status": "considering"
+  },
+  {
+    "id": 3,
+    "title": "Flutter Mobile Dev Bootcamp",
+    "category": "Bootcamp",
+    "desc": "Two-day bootcamp on Flutter for building cross-platform mobile apps from scratch.",
+    "by": "@sneha",
+    "votes": 31,
+    "status": "approved"
+  },
+  {
+    "id": 4,
+    "title": "Tech Resume Review Workshop",
+    "category": "Workshop",
+    "desc": "Industry professionals review club member resumes and LinkedIn profiles.",
+    "by": "@rahulj",
+    "votes": 15,
+    "status": "pending"
+  },
+  {
+    "id": 5,
+    "title": "AI Tools Hackathon",
+    "category": "Hackathon",
+    "desc": "Build creative projects using latest AI tools — 12-hour hackathon format.",
+    "by": "@vikram",
+    "votes": 8,
+    "status": "pending"
+  }
+]

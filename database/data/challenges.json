@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "title": "UI/UX Redesign Challenge",
+    "difficulty": "Easy",
+    "category": "UI/UX",
+    "deadline": "Apr 20, 2026",
+    "submissions": 34,
+    "status": "live",
+    "desc": "Redesign the college portal homepage with a modern, accessible interface. Submit your Figma prototype and live coded version."
+  },
+  {
+    "id": 2,
+    "title": "Full-Stack Social Platform",
+    "difficulty": "Hard",
+    "category": "Full-Stack",
+    "deadline": "Apr 28, 2026",
+    "submissions": 12,
+    "status": "live",
+    "desc": "Build a minimal social media platform with auth, posts, likes, and real-time notifications. Deploy it and submit GitHub + live URL."
+  },
+  {
+    "id": 3,
+    "title": "RESTful API Design Sprint",
+    "difficulty": "Medium",
+    "category": "API Design",
+    "deadline": "Apr 15, 2026",
+    "submissions": 28,
+    "status": "live",
+    "desc": "Design and implement a well-documented REST API for a library management system with auth, CRUD, and pagination."
+  },
+  {
+    "id": 4,
+    "title": "Open Innovation: Climate Tech",
+    "difficulty": "Hard",
+    "category": "Open Innovation",
+    "deadline": "May 5, 2026",
+    "submissions": 7,
+    "status": "upcoming",
+    "desc": "Build any web application that addresses a climate change problem. Judged on impact, innovation, and technical execution."
+  },
+  {
+    "id": 5,
+    "title": "CSS Art Challenge",
+    "difficulty": "Easy",
+    "category": "UI/UX",
+    "deadline": "Apr 10, 2026",
+    "submissions": 41,
+    "status": "closed",
+    "desc": "Create a stunning piece of art using only HTML and CSS — no images, no SVG, no Canvas. Most creative entry wins."
+  },
+  {
+    "id": 6,
+    "title": "Microservices Architecture",
+    "difficulty": "Medium",
+    "category": "API Design",
+    "deadline": "Apr 22, 2026",
+    "submissions": 15,
+    "status": "live",
+    "desc": "Build a simple e-commerce backend using microservices with Docker. Include auth, product, and order services."
+  }
+]

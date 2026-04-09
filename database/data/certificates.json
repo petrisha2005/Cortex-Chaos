@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "event": "Web Dev Workshop",
+    "date": "Feb 10, 2026",
+    "type": "Participation",
+    "icon": "🌐"
+  },
+  {
+    "id": 2,
+    "event": "UI/UX Design Bootcamp",
+    "date": "Feb 28, 2026",
+    "type": "Completion",
+    "icon": "🎨"
+  },
+  {
+    "id": 3,
+    "event": "DevJam Spring — Runner Up",
+    "date": "Mar 15, 2026",
+    "type": "Achievement",
+    "icon": "🥈"
+  }
+]

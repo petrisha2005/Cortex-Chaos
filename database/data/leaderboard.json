@@ -1,0 +1,102 @@
+[
+  {
+    "name": "Riya Mehta",
+    "handle": "riyam",
+    "score": 1240,
+    "submissions": 18,
+    "badge": "👑",
+    "rank": 1,
+    "color": "rgba(168,85,247,0.2)",
+    "emoji": "🌟"
+  },
+  {
+    "name": "Aditya Kumar",
+    "handle": "aditk",
+    "score": 1105,
+    "submissions": 15,
+    "badge": "👑",
+    "rank": 2,
+    "color": "rgba(245,166,35,0.2)",
+    "emoji": "🏆"
+  },
+  {
+    "name": "Neha Sharma",
+    "handle": "nehas",
+    "score": 980,
+    "submissions": 14,
+    "badge": "🔵",
+    "rank": 3,
+    "color": "rgba(0,245,212,0.2)",
+    "emoji": "⚡"
+  },
+  {
+    "name": "Rahul Jain",
+    "handle": "rahulj",
+    "score": 904,
+    "submissions": 11,
+    "badge": "🔵",
+    "rank": 4,
+    "color": "rgba(230,57,70,0.2)",
+    "emoji": "🚀"
+  },
+  {
+    "name": "Pooja Nair",
+    "handle": "poojan",
+    "score": 862,
+    "submissions": 12,
+    "badge": "🔵",
+    "rank": 5,
+    "color": "rgba(34,197,94,0.2)",
+    "emoji": "💡"
+  },
+  {
+    "name": "Alex Johnson",
+    "handle": "alexj",
+    "score": 847,
+    "submissions": 12,
+    "badge": "🔵",
+    "rank": 6,
+    "color": "rgba(230,57,70,0.15)",
+    "emoji": "⚡"
+  },
+  {
+    "name": "Karan Patel",
+    "handle": "karanp",
+    "score": 720,
+    "submissions": 9,
+    "badge": "🟢",
+    "rank": 7,
+    "color": "rgba(0,245,212,0.15)",
+    "emoji": "🤖"
+  },
+  {
+    "name": "Simran Bedi",
+    "handle": "simranb",
+    "score": 650,
+    "submissions": 8,
+    "badge": "🟢",
+    "rank": 8,
+    "color": "rgba(245,166,35,0.15)",
+    "emoji": "🎨"
+  },
+  {
+    "name": "Dev Choudhary",
+    "handle": "devc",
+    "score": 540,
+    "submissions": 7,
+    "badge": "🟢",
+    "rank": 9,
+    "color": "rgba(168,85,247,0.15)",
+    "emoji": "💻"
+  },
+  {
+    "name": "Meera Rao",
+    "handle": "meerar",
+    "score": 420,
+    "submissions": 6,
+    "badge": "🟢",
+    "rank": 10,
+    "color": "rgba(34,197,94,0.15)",
+    "emoji": "🌱"
+  }
+]

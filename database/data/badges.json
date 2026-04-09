@@ -1,0 +1,58 @@
+[
+  {
+    "emoji": "🥇",
+    "name": "First Submit",
+    "desc": "Submitted your first challenge",
+    "pts": 0,
+    "earned": true
+  },
+  {
+    "emoji": "🔵",
+    "name": "Expert",
+    "desc": "Reached 500+ XP",
+    "pts": 500,
+    "earned": true
+  },
+  {
+    "emoji": "🎟️",
+    "name": "Event Goer",
+    "desc": "Attended 5+ events",
+    "pts": 0,
+    "earned": true
+  },
+  {
+    "emoji": "🔥",
+    "name": "Win Streak",
+    "desc": "Won 3 challenges in a row",
+    "pts": 0,
+    "earned": true
+  },
+  {
+    "emoji": "🏆",
+    "name": "Hackathon Hero",
+    "desc": "Won or placed in a hackathon",
+    "pts": 0,
+    "earned": false
+  },
+  {
+    "emoji": "💡",
+    "name": "Idea Maker",
+    "desc": "Had a suggestion approved",
+    "pts": 0,
+    "earned": false
+  },
+  {
+    "emoji": "🌟",
+    "name": "Core Star",
+    "desc": "Reached 750+ contribution points",
+    "pts": 750,
+    "earned": false
+  },
+  {
+    "emoji": "👑",
+    "name": "Legend",
+    "desc": "Reached 1000+ XP",
+    "pts": 1000,
+    "earned": false
+  }
+]
