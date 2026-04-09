@@ -2,7 +2,8 @@
 
 A full-featured college tech club management platform with events, challenges, projects, leaderboard, gallery, and admin panel.
 
----
+LIVE DEMO 
+https://lalitha-70436.github.io/cortex-chaos/
 
 ## 📁 Project Structure
 
